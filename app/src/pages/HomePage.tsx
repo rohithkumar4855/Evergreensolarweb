@@ -21,7 +21,7 @@ export default function HomePage() {
     title: 'Solar Panel Installation in Nellore, Andhra Pradesh | Ever Green Solar Systems',
     description:
       'Ever Green Solar Systems provides rooftop solar panel installation, maintenance, and commercial solar EPC services in Nellore and across Andhra Pradesh.',
-    path: '/home',
+    path: '/',
   });
 
   useEffect(() => {
