@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Solar Systems Deep Purple Theme */
+    --background: 260 33% 7%; /* #0c0a1a */
+    --foreground: 0 0% 100%;
+    --card: 255 35% 14%; /* #1a1530 */
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 72 100% 50%; /* #c4ff00 */
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 72 100% 50%;
+    --accent-foreground: 0 0% 0%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 72 100% 50%;
+    --radius: 0.625rem;
+    
+    /* Solar Systems Colors */
+    --solar-lime: #c4ff00;
+    --solar-dark: #0c0a1a;
+    --solar-card: #1a1530;
+    --solar-border: rgba(255, 255, 255, 0.1);
+  }
+
+  html,
+  body {
+    overflow-y: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+  }
+}
