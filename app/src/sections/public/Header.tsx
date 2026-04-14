@@ -4,7 +4,7 @@ import { Menu, X, Calculator, MapPin, Home, Lock, ArrowUpRight } from 'lucide-re
 import { Button } from '../../components/ui/button';
 
 const navLinks = [
-  { href: '/home', label: 'Home', icon: Home },
+  { href: '/', label: 'Home', icon: Home },
   { href: '/projects', label: 'Projects', icon: MapPin },
   { href: '/calculator', label: 'Calculator', icon: Calculator },
   { href: '/services', label: 'Services', icon: Home },
